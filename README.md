@@ -8,12 +8,16 @@
 - HTML
 - Java
 - Manual testing 
+- Python
+- AI/ML
+
+
 
 💻 I’m working on:
 - Instagram Analytics Dashboard
 
 🎯 Goal:
-To become a skilled Software Tester.
+To become a skilled Software Tester. Also working on Software Development Skill 
 ---
 
 ## 🛠️ Tech Stack
